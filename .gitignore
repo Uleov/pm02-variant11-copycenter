@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+*.zip
+client_a/local_drafts.json
+report.csv
+11. Заказы и расход бумаги в копицентре.docx
